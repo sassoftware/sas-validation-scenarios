@@ -11,7 +11,7 @@ dependencies = ["deepmerge>=2.0", "kubernetes>=29.0", "platformdirs>=4.0", "psut
 
 [project.optional-dependencies]
 # Run workloads with Locust on this machine: sas-validation run --local
-local = ["locust>=2.20", "locust-plugins[playwright]>=4.4", "playwright>=1.40", "python-dotenv>=1.0"]
+local = ["locust>=2.20", "locust-plugins[playwright]>=4.4", "playwright>=1.44", "python-dotenv>=1.0"]
 
 [project.scripts]
 sas-validation = "scenario_package.cli:app"
